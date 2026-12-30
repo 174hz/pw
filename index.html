@@ -7,13 +7,21 @@
   <style>
     :root { --navy:#0f172a; --slate:#475569; --emerald:#059669; --bg:#f8fafc; --border:#cbd5e1; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--navy); line-height:1.5; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--navy); line-height:1.55; }
     .topbar { background:var(--navy); color:#fff; text-align:center; padding:10px 16px; font-size:0.9rem; }
     .topbar a { color:#6ee7b7; font-weight:700; text-decoration:none; }
-    .wrap { max-width:960px; margin:0 auto; padding:28px 18px 60px; }
-    .grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:24px; align-items:start; }
+    .wrap { max-width:980px; margin:0 auto; padding:32px 18px 60px; }
+    .grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:28px; align-items:start; }
     @media (max-width:820px) { .grid { grid-template-columns:1fr; } }
-    .box { background:#fff; border:1px solid var(--border); border-radius:12px; padding:20px; box-shadow:0 10px 24px rgba(15,23,42,0.06); }
+    .badge { display:inline-block; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; font-size:0.82rem; font-weight:700; padding:4px 10px; border-radius:999px; margin-bottom:14px; }
+    h1 { margin:0 0 12px; font-size:clamp(1.9rem,4vw,2.5rem); line-height:1.15; }
+    .lead { margin:0 0 20px; font-size:1.05rem; color:var(--slate); }
+    .highlights { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin:20px 0 24px; }
+    @media (max-width:520px) { .highlights { grid-template-columns:1fr; } }
+    .highlight-card { background:#fff; border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+    .highlight-card strong { display:block; font-size:0.95rem; margin-bottom:4px; color:var(--navy); }
+    .highlight-card span { font-size:0.87rem; color:var(--slate); }
+    .box { background:#fff; border:1px solid var(--border); border-radius:12px; padding:22px; box-shadow:0 10px 24px rgba(15,23,42,0.06); }
     label { display:block; font-weight:600; font-size:0.9rem; margin:12px 0 5px; }
     input, select { width:100%; padding:11px 12px; border:1px solid var(--border); border-radius:8px; font-size:1rem; }
     .radios { display:grid; gap:8px; }
@@ -26,7 +34,11 @@
     .msg { margin-top:10px; font-size:0.9rem; color:var(--slate); }
     .ok { color:var(--emerald); font-weight:700; }
     .err { color:#b91c1c; font-weight:600; }
-    footer { margin-top:36px; font-size:0.85rem; color:var(--slate); }
+    .steps { margin-top:18px; padding-top:16px; border-top:1px solid var(--border); }
+    .steps h3 { margin:0 0 8px; font-size:1rem; }
+    .steps ol { margin:0; padding-left:18px; color:var(--slate); font-size:0.92rem; }
+    .steps li { margin-bottom:5px; }
+    footer { margin-top:36px; padding-top:18px; border-top:1px solid var(--border); font-size:0.85rem; color:var(--slate); }
   </style>
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -40,20 +52,53 @@
 </head>
 <body>
   <div class="topbar">
-    Confidential Assistance &bull; Call <a href="tel:6472046883">647-204-6883</a>
+    Confidential Canada-Wide Assistance &bull; Call <a href="tel:6472046883">647-204-6883</a>
   </div>
 
   <main class="wrap">
     <div class="grid">
       <div>
-        <h1 style="margin:0 0 12px; font-size:2.2rem; line-height:1.15;">Pardon &amp; U.S. Entry Waiver Eligibility</h1>
-        <p class="msg" style="font-size:1.05rem;">
-          Select what you need, verify your <strong>+1</strong> mobile number via SMS, and a specialist will follow up directly.
-          Standard SMS rates may apply.
+        <div class="badge">Over 4 Decades of Combined Team Experience</div>
+        <h1>Pardon &amp; U.S. Entry Waiver Eligibility</h1>
+        <p class="lead">
+          Don't let an old record hold back your career, travel plans, or peace of mind. Our team brings over
+          40 years of hands-on experience guiding Canadians through Record Suspensions (Pardons) and U.S. Entry
+          Waivers (Form I-192) from start to finish.
         </p>
+
+        <div class="highlights">
+          <div class="highlight-card">
+            <strong>40+ Years of Experience</strong>
+            <span>Seasoned specialists who know the paperwork, court records, and filing standards inside and out.</span>
+          </div>
+          <div class="highlight-card">
+            <strong>100% Confidential</strong>
+            <span>Your inquiry and personal history are handled discreetly with direct, one-on-one follow-up.</span>
+          </div>
+          <div class="highlight-card">
+            <strong>Fast &amp; Efficient</strong>
+            <span>We keep your file moving without unnecessary delays so you can get answers and next steps quickly.</span>
+          </div>
+          <div class="highlight-card">
+            <strong>Fairly Priced</strong>
+            <span>Straightforward, transparent rates with no surprise fees or confusing fine print.</span>
+          </div>
+        </div>
+
+        <div class="steps">
+          <h3>How It Works</h3>
+          <ol>
+            <li><strong>Complete the quick intake</strong> and select whether you need a Pardon, U.S. Waiver, or both.</li>
+            <li><strong>Verify your +1 mobile number</strong> via SMS to protect your privacy and confirm a real request.</li>
+            <li><strong>Receive a direct callback</strong> from <strong>647-204-6883</strong> to review your eligibility and exact next steps.</li>
+          </ol>
+        </div>
       </div>
 
       <div class="box">
+        <h2 style="margin:0 0 4px; font-size:1.2rem;">Free Eligibility Assessment</h2>
+        <div class="msg" style="margin:0 0 8px;">Verify your mobile number via SMS for a direct, confidential callback. Standard SMS rates may apply.</div>
+
         <form id="pwForm">
           <label>What do you need?</label>
           <div class="radios">
@@ -74,7 +119,10 @@
             <option>Atlantic / Territories</option>
           </select>
 
-          <label for="timeframe">Time Since Completion</label>
+          <label for="timeframe">How long ago did you finish your sentence or fines?</label>
+          <div class="msg" style="margin:0 0 6px; font-size:0.82rem;">
+            Count from when probation ended, jail time finished, or all fines were fully paid—not the arrest date.
+          </div>
           <select id="timeframe" name="timeframe" required>
             <option value="">Select timeframe</option>
             <option>Under 5 years</option><option>5–10 years</option><option>10+ years</option><option>Unsure</option>
@@ -97,7 +145,7 @@
     </div>
 
     <footer>
-      Private assistance service; not affiliated with the Parole Board of Canada or U.S. CBP. Direct line: 647-204-6883.
+      Private assistance service; not affiliated with the Parole Board of Canada or U.S. CBP. Direct line: <a href="tel:6472046883">647-204-6883</a>.
     </footer>
   </main>
 
